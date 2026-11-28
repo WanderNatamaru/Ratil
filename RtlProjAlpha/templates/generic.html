@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <meta charset="UTC-8">
+        <title>Ratil | Home</title>
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/index_styles.css') }}">
+
+        <!-- Load favicon -->
+        <link rel="icon" type="image/x-icon" href="{{url_for('static', filename='images/ninofavicon.jpg')}}">
+
+        <!-- Load fonts 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Yuji+Boku&display=swap" rel="stylesheet"> -->
+
+    </head>
+    <body>
+        <header class="headerContainer">
+            <div class="logoContainer">
+                <a href="{{url_for('index')}}">
+                    <img src="{{url_for('static', filename='images/ninofavicon.jpg')}}" alt="Ratil Logo" class="logo shadowElement">
+                </a>
+                <a href="{{url_for('index')}}">
+                    <h1>Ratil</h1>
+                </a>
+            </div>
+            
+            <div class="navContainer">
+                <nav class="navBar">
+                    <a href="{{url_for('index')}}" class="navItem shadowElement">Home</a>
+                    <a href="{{url_for('index')}}" class="navItem shadowElement">Timer</a>
+                </nav>
+            </div>
+
+            <div class="profileContainer">
+                <a id="logInButton" class="shadowElement" onclick="alertWIP()" href="">Log In</a>
+            </div>
+            
+        </header>
+
+        <!-- Content -->
+        
+        
+
+        <footer class="footerContainer">
+            <p style="color: rgb(250, 250, 255); text-align: center;">"If for millennia to come, our descendants have sailed along the stars, they shall greatly exalt her name."</p>
+        </footer>
+        
+        <!-- JavaScript -->
+        <script src="{{url_for('static', filename='js/global.js')}}"></script>
+        <script src="{{url_for('static', filename='js/index_script.js')}}"></script>
+        <script>
+            setTimeout(() => { // Fade-in
+                document.getElementById("fadeInElement").classList.add("show");
+            }, 500);
+        </script>
+    </body>
+</html>

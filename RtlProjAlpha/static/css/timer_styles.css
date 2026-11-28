@@ -1,0 +1,125 @@
+@font-face {
+    font-family: 'Digital7';
+    src: url('../fonts/DSEG7Classic-Bold.ttf') format('truetype');
+}
+.wLiveWallpaper {
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    user-select: none;
+    position: fixed;
+    z-index: -10;
+    object-fit: cover;
+}
+.contentContainer {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center horizontally */
+    align-items: flex-start; /* Align to top vertically */
+    background-color: rgb(51, 52, 50, 0.7);
+    margin: 25px;
+    padding: 5px 25%;
+    min-height: 100vh;
+    border-radius: 4px;
+}
+.timerContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.timerTitleContainer {
+    border: 1px solid antiquewhite;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+}
+.timerInputCountdownButtonsContainer {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid antiquewhite;
+    border-radius: 20px;
+    margin: 20px;
+    width: 90%;
+}
+.timerInputCountdownContainer {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    /* border-radius: 20px;
+    background-color: #323232; */
+}
+.timerInputContainer {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+#timerInput {
+    width: 30%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid rgb(218, 221, 216);
+    border-radius: 4px;
+    background-color: rgb(51, 52, 50);
+    color: white;
+    font-size: 50px;
+    font-family: 'Digital7', monospace;
+    transition: width 0.4s ease-in-out, background-color 0.4s ease;
+}
+#timerInput:focus {
+    background-color: rgb(56, 48, 46);
+    border: 3px solid #555;
+    width: 50%;
+}
+#timerCountdown {
+    font-size: 50px;
+    font-family: 'Digital7', monospace;
+    margin: 10px;
+}
+.timerButtons {
+    border-radius: 20px;
+    /* background-color: #323232; */
+    margin: 20px;
+    justify-content: space-around;
+}
+.timerButton {
+    transition: transform 0.1s ease; /* Smooth animation */
+}
+.timerButton:active {
+    transform: scale(0.9); /* Shrinks to 90% size */
+}
+#startButton {
+    background-color: rgb(236, 235, 228);
+    color: rgb(56, 48, 46);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#pauseButton {
+    background-color: rgb(236, 235, 228);
+    color: rgb(56, 48, 46);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#stopButton {
+    background-color: rgb(236, 235, 228);
+    color: rgb(56, 48, 46);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+/*         Color Palette
+    Carbon Black: rgb(28, 28, 28)
+    Graphite: rgb(51, 52, 50)
+    Deep Mocha: rgb(56, 48, 46)
+    Alabaster Gray: rgb(218, 221, 216)
+    Soft Linen: rgb(236, 235, 228)
+    Platinum: rgb(238, 240, 242)
+    Ghost White: rgb(250, 250, 255)
+*/
+/* Tip: Use glass morphism to put a container over an image */
